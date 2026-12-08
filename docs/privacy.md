@@ -29,10 +29,7 @@
 
 ## ▷ Adblock Filters
 
-* **Note** - Always check extra uBO filters in settings before trying third-party filter lists.
-
-It's a good idea to check (and enable) additional filter lists present in your Adblocking system before trying third-party custom filters. 
-
+* **Note** - Always check extra uBO filters in settings before trying third-party filter lists. It's a good idea to check (and enable) additional filter lists present in your Adblocking system before trying third-party custom filters.
 
 ***
 
@@ -79,7 +76,7 @@ It's a good idea to check (and enable) additional filter lists present in your A
 * [HaGeZi DNS](https://github.com/hagezi/dns-servers) - Free, Non-Commercial EU DNS Servers
 * [CleanBrowsing](https://cleanbrowsing.org/filters/) or [DNS for Family](https://dnsforfamily.com/) - Family Filtering with Safe Search & Malware Protection
 * [Control D](https://controld.com/free-dns) - Control Free DNS / [X](https://x.com/controldns) / [Subreddit](https://reddit.com/r/ControlD/) / [Discord](https://discord.gg/dns)
-* [dns.sb](https://dns.sb/) - Free, Fast & No-Log Public DNS Resolver
+* [dns.sb](https://dns.sb/) - Free, Fast & No-Log Public DNS Resolver / [GitHub](https://github.com/dns-sb/dns.sb)
 
 ***
 
